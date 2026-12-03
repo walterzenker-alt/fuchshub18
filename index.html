@@ -386,6 +386,12 @@
 
 .owner-qr{margin:0;text-align:center;width:124px}.owner-qr img{display:block;width:112px;height:112px;margin:0 auto;background:#fff;border-radius:6px;padding:4px}.owner-qr figcaption{font-size:10.5px;line-height:1.35;color:#5b6b60;margin-top:6px}
 @media(max-width:1000px){.owner-qr{display:none}}
+.rate-burst{position:absolute;top:18px;right:18px;z-index:4;width:150px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;background:var(--lime);color:#13261d;font-weight:850;font-size:17px;line-height:1.12;text-decoration:none;clip-path:polygon(50% 0%,59% 12%,72% 4%,75% 18%,90% 15%,86% 29%,100% 34%,90% 45%,100% 56%,87% 62%,93% 76%,78% 76%,76% 91%,63% 85%,54% 100%,45% 87%,32% 96%,28% 82%,13% 86%,15% 71%,0% 66%,10% 54%,0% 43%,12% 36%,6% 22%,21% 20%,22% 6%,36% 12%);transform:rotate(-10deg);animation:burst 2.6s ease-in-out infinite}
+.rate-burst span{display:block;padding:0 14px}
+@keyframes burst{0%,100%{transform:rotate(-10deg) scale(1)}50%{transform:rotate(-6deg) scale(1.08)}}
+@media(prefers-reduced-motion:reduce){.rate-burst{animation:none}}
+@media(max-width:760px){.rate-burst{width:112px;height:112px;font-size:13px;top:12px;right:12px}}
+.feature .vd-word,.feature .vd-word span{display:inline!important;margin:0!important;font-size:inherit!important;color:inherit;line-height:inherit!important;max-width:none!important}
 </style>
   <script type="application/ld+json">
 {
@@ -489,7 +495,7 @@
         <div class="hero-actions"><a href="anfrage/?thema=verk%C3%A4uferdarlehen" class="btn btn-dark">Finanzierung anfragen</a><a href="#grundstueck" class="btn btn-outline">Grundstück ansehen</a></div>
         <p class="hero-note">Kaufpreis des Grundstücks: <b>1.250.000 €</b> · Verkäuferdarlehen ist Teil der Finanzierung, kein Preisnachlass. Konditionen siehe Beispiel im Abschnitt Finanzierung.<br><sup>¹</sup> Das Verkäuferdarlehen (bis zu 300.000 €) kann die übliche Eigenkapitalquote ersetzen, wenn Ihre Bank es als Eigenkapital anerkennt. Alle zehn Garagen sind derzeit vermietet. Die Mieteinnahmen stehen dem Käufer ab dem im Kaufvertrag vereinbarten Übergang von Nutzen und Lasten zu.</p>
       </div>
-      <div class="hero-art hero-reel"><video class="hero-video" autoplay muted loop playsinline controls preload="metadata" poster="reel-verkaeuferdarlehen-garagen.jpg" aria-label="Kurzvideo: Verkäuferdarlehen und vermietete Garagen"><source src="reel-verkaeuferdarlehen-garagen.mp4" type="video/mp4"></video></div>
+      <div class="hero-art hero-reel"><a class="rate-burst" href="#finanzierung" aria-label="Geringere monatliche Rate mit Verkäuferdarlehen"><span>Geringere<br>monatliche<br>Rate</span></a><video class="hero-video" autoplay muted loop playsinline controls preload="metadata" poster="reel-verkaeuferdarlehen-garagen.jpg" aria-label="Kurzvideo: Verkäuferdarlehen und vermietete Garagen"><source src="reel-verkaeuferdarlehen-garagen.mp4" type="video/mp4"></video></div>
       </section></div>
     <div class="container"><div class="metricline" aria-label="Objektdaten">
       <div class="metric"><strong>5.097 m²</strong><span>Gewerbegrundstück · erschlossen (Straße, Kanal) · Bauen nach Genehmigung*</span></div>
@@ -552,7 +558,8 @@
           <div class="feature"><strong>GRZ 0,8 · GFZ 1,6</strong><span>Großzügiges Baurecht gemäß Bebauungsplan</span></div>
           <div class="feature"><strong>Betriebsbezogenes Wohnen</strong><span>Zulässig, wenn dem Betrieb zugeordnet und untergeordnet (<a href="https://www.reischach.de/bebauungsplaene/" target="_blank" rel="noopener">Bebauungsplan</a>)</span></div>
           <div class="feature"><strong>Nahe B588 und A94</strong><span>Gewerbegebiet Fuchshub · Landkreis Altötting</span></div>
-          <div class="feature" style="grid-column:1/-1"><strong>Containerbahnhof in der Nähe</strong><span>KombiTerminal Burghausen im Chemiedreieck: Containerumschlag Lkw/Bahn, Verbindungen zu den Seehäfen Hamburg, Bremerhaven und Triest</span></div>
+          <div class="feature"><strong>Verkäuferdarlehen 2,6&nbsp;%</strong><span>Dadurch niedrigere Gesamtrate möglich (<a href="gewerbegrundstueck-verkaeuferdarlehen/">Details</a>)</span></div>
+          <div class="feature"><strong>Containerbahnhof in der Nähe</strong><span>KombiTerminal Burghausen im Chemiedreieck: Containerumschlag Lkw/Bahn, Verbindungen zu den Seehäfen Hamburg, Bremerhaven und Triest</span></div>
         </div>
         <p class="price">Kaufpreis <strong>1.250.000 €</strong> inklusive 10 vermieteter Garagen</p>
         <p style="font-size:12px;color:#647668;margin:9px 0 20px">Direkt von der Eigentümerin · keine Käuferprovision · Kaufnebenkosten zusätzlich</p>

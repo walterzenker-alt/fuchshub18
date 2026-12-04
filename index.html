@@ -517,6 +517,15 @@ dialog img{max-height:88vh;width:auto}
 .hero-photo{row-gap:8px}
 .hero-photo figcaption{margin-top:0;font-size:13px;line-height:20px;color:#5b666c}
 .umriss img{aspect-ratio:auto;height:auto}
+.hero-photo>a{position:relative;display:block}
+.map-hl{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.map-hl .rd{fill:none;stroke-width:6px;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;animation:hlblink 1.4s ease-in-out infinite}
+.map-hl .rd-a{stroke:#e4002b}.map-hl .rd-b{stroke:#f08a00}
+.map-hl .dot{fill:#5aa82e;stroke:#fff;stroke-width:2px;vector-effect:non-scaling-stroke;animation:hlblink 1.4s ease-in-out infinite}
+.map-hl .ring{fill:none;stroke:#5aa82e;stroke-width:3px;vector-effect:non-scaling-stroke;transform-box:fill-box;transform-origin:center;animation:hlring 1.4s ease-out infinite}
+@keyframes hlblink{0%,100%{opacity:.1}50%{opacity:.95}}
+@keyframes hlring{0%{transform:scale(.5);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){.map-hl .rd,.map-hl .dot{animation:none;opacity:.8}.map-hl .ring{animation:none;opacity:0}}
 </style>
 </head>
 <body>
@@ -547,7 +556,7 @@ dialog img{max-height:88vh;width:auto}
 <video aria-label="Kurzvideo: Verkäuferdarlehen und vermietete Garagen" autoplay="" class="hero-video" controls="" loop="" muted="" playsinline="" poster="reel-verkaeuferdarlehen-garagen.jpg" preload="metadata"><source src="reel-verkaeuferdarlehen-garagen.mp4" type="video/mp4"/></video>
 </div>
 </div>
-<figure class="hero-photo wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query=Fuchshub%2018%2C%2084571%20Reischach" target="_blank" rel="noopener"><img class="map" alt="Straßenkarte: Fuchshub 18 in Reischach an der B 588, wenige Minuten zur A 94 bei Neuötting und Altötting" src="strassenkarte.jpg" width="1300" height="495"/></a><figcaption>Fuchshub 18 liegt direkt an der B 588, die A 94 erreichen Sie in 5 Minuten. <a href="https://www.google.com/maps/search/?api=1&amp;query=Fuchshub%2018%2C%2084571%20Reischach" target="_blank" rel="noopener">In Google Maps öffnen</a> · Karte © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a></figcaption></figure></section>
+<figure class="hero-photo wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query=Fuchshub%2018%2C%2084571%20Reischach" target="_blank" rel="noopener"><img class="map" alt="Straßenkarte: Fuchshub 18 in Reischach an der B 588, wenige Minuten zur A 94 bei Neuötting und Altötting" src="strassenkarte.jpg" width="1300" height="495"/><svg class="map-hl" viewBox="0 0 1300 495" preserveAspectRatio="none" aria-hidden="true"><polyline class="rd rd-a" points="0,264 36,257 84,256 102,258 144,267 204,269 240,275 264,283 294,297 306,307 312,308 354,343 366,351 384,360 450,362 462,365 516,365 522,368 540,368 552,363 564,355 582,355 594,358 642,356 654,360 678,379 696,386 726,386 744,382 756,377 786,371 858,369 864,370 876,376 888,378 900,384 930,387 954,394 966,395 972,399 1014,401 1026,403 1104,401 1128,405 1140,409 1158,410 1176,416 1182,424 1242,457 1272,468 1296,470"/><polyline class="rd rd-b" points="693,25 695,30 704,40 704,50 697,60 693,85 693,100 684,135 681,140 681,145 665,165 664,170 660,175 653,200 627,225 625,230 619,235 614,245 612,265 616,275 616,280 621,290 623,300 622,310 613,315 596,320 582,335 562,350 565,355 560,360 544,365"/><polyline class="rd rd-b" points="472,372 454,397 448,412 444,417 448,427 447,432 452,457 455,462 456,472 453,477 457,487 457,492"/><circle class="ring" cx="675" cy="127" r="14"/><circle class="dot" cx="675" cy="127" r="9"/></svg></a><figcaption>Fuchshub 18 liegt direkt an der B 588, die A 94 erreichen Sie in 5 Minuten. <a href="https://www.google.com/maps/search/?api=1&amp;query=Fuchshub%2018%2C%2084571%20Reischach" target="_blank" rel="noopener">In Google Maps öffnen</a> · Karte © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a></figcaption></figure></section>
 <!-- 2 ECKDATEN -->
 <div class="facts"><div class="wrap"><div class="fgrid">
 <div class="fact"><div class="k">Fläche</div><b>5.097 m²</b><div class="n">Platz für Halle, Hof und Stellplätze</div></div>

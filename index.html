@@ -509,6 +509,11 @@ dialog img{max-height:88vh;width:auto}
 .qr img{width:74px;height:74px}
 .f-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--g);row-gap:8px}
 @media(max-width:760px){.f-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.hero-photo>a,.hero-photo figcaption{grid-column:1/-1}
+.hero-photo img.map{height:auto;border:1px solid var(--hair);object-position:50% 40%}
+.hero-photo{row-gap:8px}
+.hero-photo figcaption{margin-top:0;font-size:13px;line-height:20px;color:#5b666c}
 </style>
 </head>
 <body>
@@ -539,7 +544,7 @@ dialog img{max-height:88vh;width:auto}
 <video aria-label="Kurzvideo: Verkäuferdarlehen und vermietete Garagen" autoplay="" class="hero-video" controls="" loop="" muted="" playsinline="" poster="reel-verkaeuferdarlehen-garagen.jpg" preload="metadata"><source src="reel-verkaeuferdarlehen-garagen.mp4" type="video/mp4"/></video>
 </div>
 </div>
-<figure class="hero-photo wrap"><img alt="Luftbild Gewerbegebiet Fuchshub an der B 588" src="luft.jpg"/></figure></section>
+<figure class="hero-photo wrap"><a href="https://www.google.com/maps/search/?api=1&amp;query=Fuchshub%2018%2C%2084571%20Reischach" target="_blank" rel="noopener"><img class="map" alt="Straßenkarte: Fuchshub 18 in Reischach an der B 588, wenige Minuten zur A 94 bei Neuötting und Altötting" src="strassenkarte.jpg" width="1300" height="495"/></a><figcaption>Fuchshub 18 liegt direkt an der B 588, die A 94 erreichen Sie in 5 Minuten. <a href="https://www.google.com/maps/search/?api=1&amp;query=Fuchshub%2018%2C%2084571%20Reischach" target="_blank" rel="noopener">In Google Maps öffnen</a> · Karte © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a></figcaption></figure></section>
 <!-- 2 ECKDATEN -->
 <div class="facts"><div class="wrap"><div class="fgrid">
 <div class="fact"><div class="k">Fläche</div><b>5.097 m²</b><div class="n">Platz für Halle, Hof und Stellplätze</div></div>

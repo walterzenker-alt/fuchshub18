@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#11251e" name="theme-color"/>
 <meta content="5.097 m² Gewerbegrund in Reischach bei Altötting, an der B 588 nahe A94: ohne Makler, 10 vermietete Garagen, bis zu 300.000 € Verkäuferdarlehen zu 2,6 % Sollzins (effektiv 2,63 %). Betriebsbezogenes Wohnen nach Bebauungsplan." name="description"/>
-<title>Gewerbegrundstück Reischach (Altötting) kaufen | ohne Makler, Verkäuferdarlehen 2,6 % (eff. 2,63 %)</title>
+<title>Gewerbegrundstück Reischach (Altötting) kaufen | ohne Makler, Verkäuferdarlehen 2,6 % (eff. 2,63 %)</title>
 <link href="https://gewerbegrund.info/" rel="canonical"/>
 <meta content="index, follow, max-image-preview:large" name="robots"/>
 <meta content="ZEN eGbR · Stephanie Zenker" name="author"/>
@@ -494,6 +494,21 @@ dialog img{max-height:88vh;width:auto}
 .sec>.wrap.garages{margin-top:48px}
 @media(max-width:900px){.steps-mini{grid-template-columns:1fr}}
 
+
+/* Raster-Feinschliff 04.12.2026: alle Kanten auf die 12 Spalten */
+@media(min-width:901px){#grundstueck .kv th{width:calc((min(100vw, 1200px) - 312px)/6 + 48px)!important}}
+@media(min-width:901px){
+ .calc-grid{grid-template-columns:calc((100% - 192px)/9*5 + 96px) minmax(0,1fr)}
+}
+.btns{gap:24px}
+#unterlagen .btns{grid-template-columns:1fr}
+#kontakt img[alt="Stephanie Zenker"]{width:172px;height:172px;object-fit:cover}
+.qr-hero{gap:24px;max-width:none}
+.qr-hero img{width:74px;height:74px;padding:3px}
+.qr{gap:24px}
+.qr img{width:74px;height:74px}
+.f-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:var(--g);row-gap:8px}
+@media(max-width:760px){.f-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -514,9 +529,9 @@ dialog img{max-height:88vh;width:auto}
 <div class="wrap hero-in">
 <div class="hero-txt">
 <span class="tag">Letztes freies Grundstück im Gewerbegebiet Fuchshub</span>
-<h1>5.097 m² Gewerbegrund für Ihren eigenen Betrieb.</h1>
+<h1>5.097 m² Gewerbegrund für Ihren eigenen Betrieb.</h1>
 <p class="lead">Halle zu klein? Mietvertrag läuft aus? Hier bauen Sie Ihren eigenen Standort: erschlossen, mit Baurecht, direkt sichtbar an der B 588 und mit zehn vermieteten Garagen, die ab Übergabe Einnahmen bringen.</p>
-<ul class="checks"><li>5 Minuten zur A 94</li><li>Ohne Makler</li><li>Verkäuferdarlehen bis 300.000 €</li><li>Betriebswohnung zulässig</li><li>Gut sichtbar von der B 588</li></ul>
+<ul class="checks"><li>5 Minuten zur A 94</li><li>Ohne Makler</li><li>Verkäuferdarlehen bis 300.000 €</li><li>Betriebswohnung zulässig</li><li>Gut sichtbar von der B 588</li></ul>
 <div class="btns"><a class="btn btn-signal" href="#kontakt">Besichtigung vereinbaren</a><a class="btn btn-ghost" href="expose-gewerbegrund-reischach.pdf">Exposé herunterladen (PDF)</a></div><div class="qr-hero"><img alt="QR-Code: Anfrage mit dem Handy" height="88" src="qr/qr-anfrage-webseite.svg" width="88"/><p><b>Am Computer?</b><br/>Code mit dem Handy scannen und direkt anfragen, anrufen oder per WhatsApp schreiben.</p></div>
 </div>
 <div class="hero-side">
@@ -527,11 +542,11 @@ dialog img{max-height:88vh;width:auto}
 <figure class="hero-photo wrap"><img alt="Luftbild Gewerbegebiet Fuchshub an der B 588" src="luft.jpg"/></figure></section>
 <!-- 2 ECKDATEN -->
 <div class="facts"><div class="wrap"><div class="fgrid">
-<div class="fact"><div class="k">Fläche</div><b>5.097 m²</b><div class="n">Platz für Halle, Hof und Stellplätze</div></div>
-<div class="fact"><div class="k">Kaufpreis</div><b>1.250.000 €</b><div class="n">rund 245 €/m², inkl. 10 Garagen</div></div>
-<div class="fact"><div class="k">Mieteinnahmen</div><b>15.600 €</b><div class="n">netto pro Jahr (18.564 € brutto), ab Übergang Ihre</div></div>
-<div class="fact"><div class="k">Käuferprovision</div><b>0 €</b><div class="n">Sie sparen die Maklergebühr</div></div>
-<div class="fact hl"><div class="k">Verkäuferdarlehen bis</div><b>300.000 €</b><div class="n">2,6 % Sollzins · 2,63 % eff.</div></div>
+<div class="fact"><div class="k">Fläche</div><b>5.097 m²</b><div class="n">Platz für Halle, Hof und Stellplätze</div></div>
+<div class="fact"><div class="k">Kaufpreis</div><b>1.250.000 €</b><div class="n">rund 245 €/m², inkl. 10 Garagen</div></div>
+<div class="fact"><div class="k">Mieteinnahmen</div><b>15.600 €</b><div class="n">netto pro Jahr (18.564 € brutto), ab Übergang Ihre</div></div>
+<div class="fact"><div class="k">Käuferprovision</div><b>0 €</b><div class="n">Sie sparen die Maklergebühr</div></div>
+<div class="fact hl"><div class="k">Verkäuferdarlehen bis</div><b>300.000 €</b><div class="n">2,6 % Sollzins · 2,63 % eff.</div></div>
 </div></div></div>
 <!-- 3 ANLASS -->
 <section class="sec" id="anlass">
@@ -539,7 +554,7 @@ dialog img{max-height:88vh;width:auto}
 <div class="head"><div><div class="label">Warum jetzt</div><h2>Kennen Sie einen dieser Gründe?</h2></div><p>Wer heute einen eigenen Standort sucht, hat meist einen konkreten Anlass. Für jeden davon hat dieses Grundstück eine Antwort.</p></div>
 <div class="reasons">
 <div class="reason"><h3>Der Mietvertrag läuft aus</h3><p>Mit eigenem Grund kann Ihnen niemand mehr kündigen. Die Mieteinnahmen der Garagen decken einen Teil der laufenden Kosten.</p></div>
-<div class="reason"><h3>Die Halle ist zu klein</h3><p>GRZ 0,8 und GFZ 1,6: Sie dürfen bis zu 80 % der Fläche überbauen und auch in die Höhe gehen.</p></div>
+<div class="reason"><h3>Die Halle ist zu klein</h3><p>GRZ 0,8 und GFZ 1,6: Sie dürfen bis zu 80 % der Fläche überbauen und auch in die Höhe gehen.</p></div>
 <div class="reason"><h3>Die Miete steigt jedes Jahr</h3><p>Statt fremde Immobilien abzuzahlen, bauen Sie Wert für Ihren eigenen Betrieb auf.</p></div>
 <div class="reason"><h3>Betrieb und Zuhause trennen Kilometer</h3><p>Eine Betriebswohnung ist zulässig. Sie wohnen dort, wo Sie arbeiten.</p></div>
 </div>
@@ -565,7 +580,7 @@ dialog img{max-height:88vh;width:auto}
 <article class="card">
 <svg aria-label="Piktogramm Halle und Produktion" class="pikto" role="img" viewbox="0 0 64 64"><path d="M6 54h52"></path><path d="M8 54V24l12-8v8l12-8v8l12-8v8l12-8v38"></path><path d="M14 54V36h16v18"></path><path class="a" d="M14 42h16M14 48h16"></path><rect height="8" width="12" x="38" y="34"></rect></svg>
 <h3>Halle &amp; Produktion</h3>
-<ul><li>Bis 80 % überbaubar (GRZ 0,8)</li><li>Wandhöhe bis 7,50 m, Pultdach bis 9,50 m, Satteldach-First bis 12,50 m</li><li>Eigene Halle statt steigender Miete</li></ul>
+<ul><li>Bis 80 % überbaubar (GRZ 0,8)</li><li>Wandhöhe bis 7,50 m, Pultdach bis 9,50 m, Satteldach-First bis 12,50 m</li><li>Eigene Halle statt steigender Miete</li></ul>
 <a class="more" href="grundstueck-fuer-halle-kaufen/">Mehr zum Hallenbau →</a>
 </article>
 <article class="card">
@@ -585,7 +600,7 @@ dialog img{max-height:88vh;width:auto}
 
 <h2>Jeder, der auf der B 588 vorbeifährt, sieht Ihren Betrieb.</h2>
 <p>Das Grundstück liegt gut sichtbar direkt an der B 588 zwischen Neuötting und Eggenfelden. Für 2030 sind dort rund <strong>11.550 Fahrzeuge am Tag</strong> prognostiziert. Ihr Firmengebäude wirbt jeden Tag für Sie, ohne zusätzliche Werbekosten.</p>
-<ul class="dots lt"><li>Werbeanlagen bis 15 m² je Anlage erlaubt</li><li>Kunden finden Sie ohne Suche</li><li>Ihr Gebäude wird zur Visitenkarte</li></ul>
+<ul class="dots lt"><li>Werbeanlagen bis 15 m² je Anlage erlaubt</li><li>Kunden finden Sie ohne Suche</li><li>Ihr Gebäude wird zur Visitenkarte</li></ul>
 <p class="src">Verkehrszahl: Planfeststellungsbeschluss B 588 nördlich Reischach, Regierung von Oberbayern, 05.06.2020. Werbeanlagen: Bebauungsplan Nr. 16.</p>
 </div>
 <figure class="cb r2"><img alt="Luftbild des Grundstücks mit Straße Fuchshub" src="nah.jpg"/><figcaption>Luftbild Gewerbegebiet Fuchshub</figcaption></figure>
@@ -599,12 +614,12 @@ dialog img{max-height:88vh;width:auto}
 
 <h2>Das letzte freie Grundstück im Gewerbegebiet.</h2>
 <div class="sold">
-<div><b>2.473 m²</b><span>bereits verkauft</span></div>
-<div class="now"><b>5.097 m²</b><span>jetzt verfügbar, inkl. Garagen</span></div>
+<div><b>2.473 m²</b><span>bereits verkauft</span></div>
+<div class="now"><b>5.097 m²</b><span>jetzt verfügbar, inkl. Garagen</span></div>
 </div>
-<p class="muted">Von ursprünglich 7.570 m² sind 2.473 m² bereits verkauft. Der Standort funktioniert. Danach gibt es im Gewerbegebiet Fuchshub keine freie Fläche mehr.</p>
+<p class="muted">Von ursprünglich 7.570 m² sind 2.473 m² bereits verkauft. Der Standort funktioniert. Danach gibt es im Gewerbegebiet Fuchshub keine freie Fläche mehr.</p>
 <table class="kv">
-<tr><th>Fläche</th><td>5.097 m², Flurstück 107/24<span class="use">Platz für Halle, Hof, Stellplätze und Grün</span></td></tr>
+<tr><th>Fläche</th><td>5.097 m², Flurstück 107/24<span class="use">Platz für Halle, Hof, Stellplätze und Grün</span></td></tr>
 <tr><th>Erschließung</th><td>Straße, Kanal und Strom vorhanden, Beiträge abgerechnet, Glasfaser möglich<span class="use">Sie können planen, ohne Nachzahlungen fürchten zu müssen</span></td></tr>
 <tr><th>Baurecht</th><td>Bebauungsplan Nr. 16, Gewerbegebiet, GRZ 0,8, GFZ 1,6<span class="use">Viel Baumasse für Halle und Büro</span></td></tr>
 <tr><th>Bestand</th><td>10 Garagen, alle vermietet<span class="use">Einnahmen vom ersten Tag an</span></td></tr>
@@ -617,7 +632,7 @@ dialog img{max-height:88vh;width:auto}
 <div class="ca r2">
 
 <h3 class="h3big">Zehn Garagen, die ab Tag 1 Miete bringen.</h3>
-<p>Alle zehn Garagen sind derzeit vermietet: <strong>18.564 € brutto (15.600 € netto)</strong> im Jahr. Die bestehenden Mietverträge gehen über. Die Mieteinnahmen stehen Ihnen ab dem im Kaufvertrag vereinbarten Übergang von Nutzen und Lasten zu.</p>
+<p>Alle zehn Garagen sind derzeit vermietet: <strong>18.564 € brutto (15.600 € netto)</strong> im Jahr. Die bestehenden Mietverträge gehen über. Die Mieteinnahmen stehen Ihnen ab dem im Kaufvertrag vereinbarten Übergang von Nutzen und Lasten zu.</p>
 <p>Die meisten Mieter zahlen ein Jahr im Voraus. Das gibt Ihnen sichere Einnahmen.</p><p>Sie brauchen später die ganze Fläche? Die Garagen sind monatlich kündbar. Sie entscheiden flexibel, ob die Garagen Geld bringen oder Platz für Ihren Betrieb machen.</p>
 </div>
 <figure class="panel cb r2"><a data-plan-link="" href="garagen.jpg"><img alt="Bauplan der zehn Garagen" src="garagen.jpg"/></a><figcaption>Bauplan der Garagenzeile, zum Vergrößern antippen.</figcaption></figure>
@@ -629,17 +644,17 @@ dialog img{max-height:88vh;width:auto}
 <div class="head"><div><div class="label">Baurecht in Klartext</div><h2>Was Sie hier bauen dürfen.</h2></div><p>Alle Angaben aus dem Bebauungsplan Nr. 16 „Gewerbegebiet Fuchshub“ der Gemeinde Reischach, in Kraft seit 2016.</p></div>
 <div class="rules">
 <div class="rule"><span class="rk">Gebietsart</span><b>Gewerbegebiet (GE)</b><p>Für Handwerk, Lager, Logistik, Produktion und Dienstleistung. Ausgeschlossen sind z. B. Gaststätten, Vergnügungsstätten und Schrottplätze.</p></div>
-<div class="rule"><span class="rk">Überbaubarkeit</span><b>GRZ 0,8 · GFZ 1,6</b><p>Bis zu 80 % der Fläche bebaubar, Geschossfläche bis zum 1,6-Fachen der Grundstücksfläche.</p></div>
-<div class="rule"><span class="rk">Höhen</span><b>7,50 m Wand · bis 12,50 m First</b><p>Traufseitige Wandhöhe bis 7,50 m. Pultdach bis 9,50 m, Satteldach-First bis 12,50 m, Flachdach zulässig.</p></div>
-<div class="rule"><span class="rk">Lärm</span><b>60 dB(A) tags · 45 dB(A) nachts</b><p>Emissionskontingente je m². Nachtbetrieb ist möglich, solange diese Werte eingehalten werden. Für den Bauantrag ist ein Schallgutachten nötig.</p></div>
+<div class="rule"><span class="rk">Überbaubarkeit</span><b>GRZ 0,8 · GFZ 1,6</b><p>Bis zu 80 % der Fläche bebaubar, Geschossfläche bis zum 1,6-Fachen der Grundstücksfläche.</p></div>
+<div class="rule"><span class="rk">Höhen</span><b>7,50 m Wand · bis 12,50 m First</b><p>Traufseitige Wandhöhe bis 7,50 m. Pultdach bis 9,50 m, Satteldach-First bis 12,50 m, Flachdach zulässig.</p></div>
+<div class="rule"><span class="rk">Lärm</span><b>60 dB(A) tags · 45 dB(A) nachts</b><p>Emissionskontingente je m². Nachtbetrieb ist möglich, solange diese Werte eingehalten werden. Für den Bauantrag ist ein Schallgutachten nötig.</p></div>
 <div class="rule"><span class="rk">Wohnen</span><b>Betriebswohnung zulässig</b><p>Für Betriebsinhaber, Betriebsleiter oder Bereitschaftspersonal, wenn sie dem Betrieb zugeordnet und in Grundfläche und Baumasse untergeordnet ist.</p></div>
-<div class="rule"><span class="rk">Energie &amp; Werbung</span><b>PV auf dem Dach · Werbung bis 15 m²</b><p>Solaranlagen auf Flach- und Schrägdach zulässig. Werbeanlagen bis 15 m² je Anlage, nicht auf dem Dach.</p></div>
+<div class="rule"><span class="rk">Energie &amp; Werbung</span><b>PV auf dem Dach · Werbung bis 15 m²</b><p>Solaranlagen auf Flach- und Schrägdach zulässig. Werbeanlagen bis 15 m² je Anlage, nicht auf dem Dach.</p></div>
 </div>
 <details class="more-box"><summary>Gut zu wissen für Ihre Planung</summary>
 <ul class="dots">
-<li>Mindestens 10 % der Grundstücksfläche werden mit Bäumen und Sträuchern bepflanzt. Mit dem Bauantrag wird ein Außenanlagenplan eingereicht.</li>
+<li>Mindestens 10 % der Grundstücksfläche werden mit Bäumen und Sträuchern bepflanzt. Mit dem Bauantrag wird ein Außenanlagenplan eingereicht.</li>
 <li>Regenwasser wird breitflächig versickert oder in den Regenwasserkanal geleitet.</li>
-<li>Zäune bis 2,0 m Höhe, ohne durchgehenden Sockel.</li>
+<li>Zäune bis 2,0 m Höhe, ohne durchgehenden Sockel.</li>
 <li>Dachdeckung naturrot oder grau, nicht glänzend. Fassaden aus Putz, Blech, Holz oder Faserzement.</li>
 <li>Erdgeschoss im Mittel höchstens 30 cm über Straßenniveau.</li>
 </ul>
@@ -655,32 +670,32 @@ dialog img{max-height:88vh;width:auto}
 <section class="sec" id="baurechner">
 <div class="wrap"><div class="label">Interaktiver Flächen-Check</div>
 <div class="calc r2">
-<div class="head"><div><h2>Wie viel Platz hat Ihre Idee?</h2></div><span class="pill">5.097 m² Grundstück · GRZ 0,8 · GFZ 1,6</span></div>
-<p class="muted">Zum Start sind 4.500 m² Neubau-Gesamtfläche und 1.200 m² Außenflächen eingeplant. Beide Werte lassen sich anpassen. Rechts sehen Sie die verbleibende rechnerische Reserve.</p>
+<div class="head"><div><h2>Wie viel Platz hat Ihre Idee?</h2></div><span class="pill">5.097 m² Grundstück · GRZ 0,8 · GFZ 1,6</span></div>
+<p class="muted">Zum Start sind 4.500 m² Neubau-Gesamtfläche und 1.200 m² Außenflächen eingeplant. Beide Werte lassen sich anpassen. Rechts sehen Sie die verbleibende rechnerische Reserve.</p>
 <div class="calc-grid">
 <div class="calc-in">
-<label for="build-hall"><span>Gesamtfläche des geplanten Neubaus</span><b id="build-hall-value">4.500 m²</b></label>
+<label for="build-hall"><span>Gesamtfläche des geplanten Neubaus</span><b id="build-hall-value">4.500 m²</b></label>
 <input id="build-hall" max="7950" min="0" step="50" type="range" value="4500"/>
 <small>Rechnerische Geschossfläche insgesamt, nicht nur die Grundfläche am Boden.</small>
-<label for="build-roads"><span>Zufahrten, Stellplätze und sonstige anrechenbare Flächen</span><b id="build-roads-value">1.200 m²</b></label>
+<label for="build-roads"><span>Zufahrten, Stellplätze und sonstige anrechenbare Flächen</span><b id="build-roads-value">1.200 m²</b></label>
 <input id="build-roads" max="3850" min="0" step="50" type="range" value="1200"/>
 <small>Einschließlich vorhandener befestigter Flächen vor den Garagen, soweit anrechenbar. Die tatsächliche Fläche ist vor Ort zu prüfen.</small>
 <p class="hint"><strong>So rechnet das Beispiel:</strong> Für die Schätzung wird der Neubau auf zwei gleich große Ebenen verteilt. Nur so lassen sich Gesamtfläche und Platzbedarf am Boden vergleichen. Das ist keine Bauzusage.</p>
 </div>
 <div class="calc-out">
 <span class="rk lt">Geplante Neubau-Gesamtfläche</span>
-<b class="big" id="build-total-big">4.500 m²</b>
-<p id="build-detail-floors">Bei zwei angenommenen Ebenen: ca. 2.250 m² am Boden</p>
+<b class="big" id="build-total-big">4.500 m²</b>
+<p id="build-detail-floors">Bei zwei angenommenen Ebenen: ca. 2.250 m² am Boden</p>
 <hr/>
-<div class="row"><span>Noch zusätzlich anrechenbare Fläche</span><b id="build-remaining">446 m²</b></div>
-<p id="build-access-note">Bei 1.200 m² bereits eingeplanter Außenfläche</p>
+<div class="row"><span>Noch zusätzlich anrechenbare Fläche</span><b id="build-remaining">446 m²</b></div>
+<p id="build-access-note">Bei 1.200 m² bereits eingeplanter Außenfläche</p>
 <p class="status" id="build-status">Orientierungswert bei zwei angenommenen Ebenen – keine genehmigte Baufläche.</p>
 </div>
 </div>
-<p class="math">Vereinfachte Rechnung: <b>4.077 m²</b> GRZ-Rahmen − <b>181 m²</b> bestehende Garagen − <b id="math-hall">2.250 m²</b> Neubau am Boden − <b id="math-roads">1.200 m²</b> Außenflächen = <b id="math-rest">446 m²</b> weitere rechnerische Reserve.</p>
+<p class="math">Vereinfachte Rechnung: <b>4.077 m²</b> GRZ-Rahmen − <b>181 m²</b> bestehende Garagen − <b id="math-hall">2.250 m²</b> Neubau am Boden − <b id="math-roads">1.200 m²</b> Außenflächen = <b id="math-rest">446 m²</b> weitere rechnerische Reserve.</p>
 <div aria-label="" class="bar" id="build-progress-label" role="img"><span class="p1" id="part-garage"></span><span class="p2" id="part-hall"></span><span class="p3" id="part-roads"></span><span class="p4" id="part-free"></span></div>
 <div class="legend"><span class="l1">Vorhandene Garagen</span><span class="l2">Neubau am Boden (Modell)</span><span class="l3">Zufahrten / Stellplätze</span><span class="l4">Restliche Fläche</span></div>
-<p class="fine-p"><strong>Wichtig:</strong> Die zehn vorhandenen Garagen mit 181 m² Grundfläche werden fest abgezogen. Die GFZ 1,6 ergibt rechnerisch 8.155 m² Geschossflächenrahmen, die GRZ 0,8 begrenzt den Bodenverbrauch auf rechnerisch 4.077 m². Baugrenzen, Gebäudehöhen, Begrünung, Stellplätze und Baugenehmigung können das tatsächlich Mögliche einschränken. Hinweis zur Modellrechnung: Neubau-Bodenfläche = geplante Gesamtgeschossfläche ÷ 2. Bereits versiegelte Zufahrten und Stellplätze sind im zweiten Regler zu erfassen, da ihre Größe nicht abschließend vermessen vorliegt.</p>
+<p class="fine-p"><strong>Wichtig:</strong> Die zehn vorhandenen Garagen mit 181 m² Grundfläche werden fest abgezogen. Die GFZ 1,6 ergibt rechnerisch 8.155 m² Geschossflächenrahmen, die GRZ 0,8 begrenzt den Bodenverbrauch auf rechnerisch 4.077 m². Baugrenzen, Gebäudehöhen, Begrünung, Stellplätze und Baugenehmigung können das tatsächlich Mögliche einschränken. Hinweis zur Modellrechnung: Neubau-Bodenfläche = geplante Gesamtgeschossfläche ÷ 2. Bereits versiegelte Zufahrten und Stellplätze sind im zweiten Regler zu erfassen, da ihre Größe nicht abschließend vermessen vorliegt.</p>
 <a class="btn btn-dark" href="#kontakt">Bebauung besprechen</a>
 </div>
 </div>
@@ -693,9 +708,9 @@ dialog img{max-height:88vh;width:auto}
 <div class="ci ok"><b>Altlasten</b><p>Altlastenkataster des Landratsamts: keine Treffer für die Flurnummern 107 und 108 (Stand Bebauungsplan 2016).</p></div>
 <div class="ci ok"><b>Straße und Kanal</b><p>Erschlossen. Schmutzwasser in den öffentlichen Kanal, Regenwasser in den Regenwasserkanal oder Versickerung.</p></div>
 <div class="ci ok"><b>Baurecht</b><p>Rechtskräftiger Bebauungsplan Nr. 16, Gewerbegebiet, in Kraft seit 2016.</p></div>
-<div class="ci ok"><b>Lärm</b><p>Emissionskontingente festgelegt: 60 dB(A) tags, 45 dB(A) nachts je m².</p></div>
-<div class="ci ok"><b>Gewerbesteuer</b><p>Hebesatz Reischach 330 %. Altötting 370 %, Burghausen und Neuötting 350 %.</p></div>
-<div class="ci ok"><b>Grunderwerbsteuer</b><p>In Bayern 3,5 %, dazu Notar und Grundbuch. Keine Maklerprovision.</p></div>
+<div class="ci ok"><b>Lärm</b><p>Emissionskontingente festgelegt: 60 dB(A) tags, 45 dB(A) nachts je m².</p></div>
+<div class="ci ok"><b>Gewerbesteuer</b><p>Hebesatz Reischach 330 %. Altötting 370 %, Burghausen und Neuötting 350 %.</p></div>
+<div class="ci ok"><b>Grunderwerbsteuer</b><p>In Bayern 3,5 %, dazu Notar und Grundbuch. Keine Maklerprovision.</p></div>
 <div class="ci ok"><b>Strom und Glasfaser</b><p>Stromanschlussleitungen liegen am Grundstück. Glasfaser ist möglich.</p></div>
 <div class="ci ok"><b>Erschließungsbeiträge</b><p>Abgerechnet. Für Sie kommen keine Beiträge nach.</p></div>
 <div class="ci ok"><b>Auskunft der Gemeinde</b><p>Zu einem Padel-Court hat die Gemeinde Reischach formlos positiv Auskunft gegeben. Das ist kein Bauvorbescheid.</p></div>
@@ -709,30 +724,30 @@ dialog img{max-height:88vh;width:auto}
 <div>
 
 <h2>Die Eigentümerin finanziert mit.</h2>
-<p>Bis zu 300.000 € des Kaufpreises übernimmt die Verkäuferin als Darlehen, mit festem Zins für 10 Jahre. Dieser Teil muss nicht über die Bank laufen. Das Verkäuferdarlehen ist Teil der Finanzierung, kein Preisnachlass.</p>
+<p>Bis zu 300.000 € des Kaufpreises übernimmt die Verkäuferin als Darlehen, mit festem Zins für 10 Jahre. Dieser Teil muss nicht über die Bank laufen. Das Verkäuferdarlehen ist Teil der Finanzierung, kein Preisnachlass.</p>
 <p><strong>Warum wir das anbieten:</strong> Wir sind selbst Unternehmer und wissen, wie schwer der Schritt zum eigenen Standort an der Finanzierung hängen kann.</p>
 </div>
 <div class="fin-box">
-<div><b>300.000 €</b><span>Verkäuferdarlehen bis zu</span></div>
-<div><b>2,6 %</b><span>Sollzins p. a., fest für 10 Jahre</span></div>
-<div><b>2,63 %</b><span>effektiver Jahreszins</span></div>
+<div><b>300.000 €</b><span>Verkäuferdarlehen bis zu</span></div>
+<div><b>2,6 %</b><span>Sollzins p. a., fest für 10 Jahre</span></div>
+<div><b>2,63 %</b><span>effektiver Jahreszins</span></div>
 </div>
 </div>
 <div class="fin-adv">
 <div><h3>Weniger Bankkredit</h3><p>Der Verkäuferanteil muss nicht zusätzlich über die Bank finanziert werden. Das kann die Bankzinsen in Euro verringern.</p></div>
-<div><h3>Attraktiver Zins für diesen Teil</h3><p>2,6 % Sollzins p. a. (effektiv 2,63 %). Ein Zinsvorteil entsteht, sofern ein vergleichbares Bankangebot teurer wäre.</p></div>
+<div><h3>Attraktiver Zins für diesen Teil</h3><p>2,6 % Sollzins p. a. (effektiv 2,63 %). Ein Zinsvorteil entsteht, sofern ein vergleichbares Bankangebot teurer wäre.</p></div>
 <div><h3>Chance auf bessere Bankkonditionen</h3><p>Ein kleinerer Bankkredit kann die Finanzierung verbessern. Ob die Bank einen niedrigeren Zinssatz anbietet, hängt von Bonität und Sicherheiten ab.</p></div>
-<div><h3>Möglicherweise weniger Eigenkapital</h3><p>Das Darlehen entspricht rechnerisch bis zu 24 % des Kaufpreises. Bei geeigneter Nachranggestaltung kann die Bank es als eigenkapitalähnlich berücksichtigen. Eine eigene Anzahlung kann dennoch nötig sein.</p></div>
+<div><h3>Möglicherweise weniger Eigenkapital</h3><p>Das Darlehen entspricht rechnerisch bis zu 24 % des Kaufpreises. Bei geeigneter Nachranggestaltung kann die Bank es als eigenkapitalähnlich berücksichtigen. Eine eigene Anzahlung kann dennoch nötig sein.</p></div>
 </div>
 <div class="split">
-<div class="split-h"><span>Kaufpreis</span><b>1.250.000 €</b></div>
+<div class="split-h"><span>Kaufpreis</span><b>1.250.000 €</b></div>
 <div class="split-bar"><span style="width:24%"></span></div>
-<div class="split-l"><span><i class="c1"></i>Bis zu 24 % Verkäuferdarlehen <b>300.000 €</b></span><span><i class="c2"></i>Übriger Kaufpreis <b>950.000 €</b></span></div>
+<div class="split-l"><span><i class="c1"></i>Bis zu 24 % Verkäuferdarlehen <b>300.000 €</b></span><span><i class="c2"></i>Übriger Kaufpreis <b>950.000 €</b></span></div>
 <p>Denken Sie an die Gesamtkosten: Kaufpreis, Kaufnebenkosten und Ihr Bauvorhaben. Alle Unterlagen für Ihre Bank gibt es als <a href="unterlagen-bank-steuerberater.pdf">PDF zum Weiterleiten</a>.</p>
 </div>
 <details class="legal-box"><summary>Pflichtangaben und repräsentatives Beispiel</summary>
-<p>Rechnerisch deckt das Verkäuferdarlehen bis zu 24 % des Kaufpreises ab. Das bedeutet nicht automatisch 24 % anrechenbares Eigenkapital. Der restliche Kaufpreis ist nicht automatisch von der Bank finanziert. Kaufnebenkosten kommen hinzu. Eigenkapitalanerkennung, Bankzins und Kreditentscheidung liegen bei der finanzierenden Bank. Keine Vollfinanzierungs- oder Zinszusage.</p>
-<p><strong>Repräsentatives Beispiel:</strong> Nettodarlehensbetrag 300.000 €, gebundener Sollzins 2,60 % p. a. fest für 10 Jahre, effektiver Jahreszins 2,63 %, 120 Monatsraten zu je 2.841,76 €, Gesamtbetrag 341.011,20 € (davon Zinsen 41.011,20 €). Keine Bearbeitungsgebühr. Darlehensgeberin: ZEN eGbR, Fuchshub 18, 84571 Reischach. Vergabe nach Bonitätsprüfung, ein Anspruch besteht nicht. Sicherheiten und Rang regelt der notarielle Kaufvertrag.</p>
+<p>Rechnerisch deckt das Verkäuferdarlehen bis zu 24 % des Kaufpreises ab. Das bedeutet nicht automatisch 24 % anrechenbares Eigenkapital. Der restliche Kaufpreis ist nicht automatisch von der Bank finanziert. Kaufnebenkosten kommen hinzu. Eigenkapitalanerkennung, Bankzins und Kreditentscheidung liegen bei der finanzierenden Bank. Keine Vollfinanzierungs- oder Zinszusage.</p>
+<p><strong>Repräsentatives Beispiel:</strong> Nettodarlehensbetrag 300.000 €, gebundener Sollzins 2,60 % p. a. fest für 10 Jahre, effektiver Jahreszins 2,63 %, 120 Monatsraten zu je 2.841,76 €, Gesamtbetrag 341.011,20 € (davon Zinsen 41.011,20 €). Keine Bearbeitungsgebühr. Darlehensgeberin: ZEN eGbR, Fuchshub 18, 84571 Reischach. Vergabe nach Bonitätsprüfung, ein Anspruch besteht nicht. Sicherheiten und Rang regelt der notarielle Kaufvertrag.</p>
 <p>Die konkrete Finanzierung, eine mögliche Anerkennung als Eigenkapitalersatz und die Bankkonditionen hängen von der Entscheidung Ihrer Bank sowie den individuell vereinbarten Darlehensbedingungen ab. Keine Finanzierungs-, Steuer- oder Anlageberatung.</p>
 </details>
 <a class="btn btn-signal" href="#kontakt">Finanzierung besprechen</a>
@@ -774,7 +789,7 @@ dialog img{max-height:88vh;width:auto}
 <div><b>Autobahn</b><span>5 Minuten bis zur A 94</span></div>
 <div><b>Güterverkehr</b><span>KombiTerminal Burghausen im Chemiedreieck</span></div>
 <div><b>Kunden &amp; Fachkräfte</b><span>Landkreis Altötting, Chemiedreieck, Rottal-Inn</span></div>
-<div><b>Gewerbesteuer</b><span>Hebesatz 330 %, niedriger als Altötting (370 %)</span></div>
+<div><b>Gewerbesteuer</b><span>Hebesatz 330 %, niedriger als Altötting (370 %)</span></div>
 </div>
 <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Fuchshub%2018%2C%2084571%20Reischach">Lage in Google Maps</a>
 </div>
@@ -819,16 +834,16 @@ dialog img{max-height:88vh;width:auto}
 <h2 class="r2">Gewerbegrundstück Reischach: die wichtigsten Fragen.</h2>
 <div class="faq">
 <details><summary>Wo liegt das angebotene Gewerbegrundstück?</summary><p>Das Grundstück liegt im Gewerbegebiet Fuchshub, Fuchshub 18, 84571 Reischach, im Landkreis Altötting. Es liegt gut sichtbar an der B 588. Die A 94 erreichen Sie in 5 Minuten.</p></details>
-<details><summary>Welches Flurstück steht zum Verkauf?</summary><p>Zum Verkauf steht das Flurstück 107/24 mit 5.097 m² Grundstücksfläche. Flurstück 107/45 ist bereits verkauft. Die farbige Karte auf dieser Seite ist eine schematische Markierung und ersetzt keinen amtlichen Lageplan.</p></details>
+<details><summary>Welches Flurstück steht zum Verkauf?</summary><p>Zum Verkauf steht das Flurstück 107/24 mit 5.097 m² Grundstücksfläche. Flurstück 107/45 ist bereits verkauft. Die farbige Karte auf dieser Seite ist eine schematische Markierung und ersetzt keinen amtlichen Lageplan.</p></details>
 <details><summary>Gibt es im Gewerbegebiet noch andere freie Grundstücke?</summary><p>Nein. Fuchshub 18 ist das letzte freie Grundstück im Gewerbegebiet Fuchshub.</p></details>
-<details><summary>Was kosten Grundstück und bestehende Garagen?</summary><p>Der Kaufpreis beträgt 1.250.000 € inklusive zehn vermieteter Garagen. Die angegebenen jährlichen Nettomieteinnahmen aus den Garagen betragen 15.600 €. Der Verkauf erfolgt direkt durch die Eigentümerin ohne Käuferprovision.</p></details>
-<details><summary>Wie funktioniert das Verkäuferdarlehen?</summary><p>Die Verkäuferin bietet für einen Teil des Kaufpreises bis zu 300.000 € Darlehen an: gebundener Sollzins 2,60 % p. a. für 10 Jahre, effektiver Jahreszins 2,63 %, Rückzahlung in 120 gleichen Monatsraten. Dadurch sinkt der Betrag, der für den Kauf über die Bank oder eigene Mittel gedeckt werden muss. Sicherheiten und eine mögliche Nachrangvereinbarung regelt der notarielle Kaufvertrag. Vergabe nach Bonitätsprüfung, ein Anspruch besteht nicht.</p></details>
-<details><summary>Spare ich damit Bankzinsen und bekomme ich günstigere Bankkonditionen?</summary><p>Für den durch das Verkäuferdarlehen finanzierten Anteil wird kein zusätzlicher Bankkredit benötigt. Liegt der Zins für einen vergleichbaren Bankkredit über 2,6 % p. a., kann sich daraus ein Zinsvorteil ergeben. Ob die Bank für den verbleibenden Kredit einen niedrigeren Zinssatz anbietet, hängt von deren Bonitäts- und Sicherheitenprüfung ab. Eine Ersparnis oder Kreditzusage ist nicht garantiert.</p></details>
-<details><summary>Kann das Verkäuferdarlehen die erforderliche Anzahlung ersetzen?</summary><p>Das angebotene Verkäuferdarlehen macht rechnerisch bis zu 24 % des Kaufpreises aus. Wird es bankgerecht und gegebenenfalls nachrangig ausgestaltet, kann die Bank es teilweise oder ganz als wirtschaftliches Eigenkapital anerkennen. Es ist jedoch keine automatische Eigenkapitalzahlung und ersetzt die von der Bank geforderte eigene Anzahlung nicht zwingend. Kaufnebenkosten sind zusätzlich zu berücksichtigen.</p></details>
+<details><summary>Was kosten Grundstück und bestehende Garagen?</summary><p>Der Kaufpreis beträgt 1.250.000 € inklusive zehn vermieteter Garagen. Die angegebenen jährlichen Nettomieteinnahmen aus den Garagen betragen 15.600 €. Der Verkauf erfolgt direkt durch die Eigentümerin ohne Käuferprovision.</p></details>
+<details><summary>Wie funktioniert das Verkäuferdarlehen?</summary><p>Die Verkäuferin bietet für einen Teil des Kaufpreises bis zu 300.000 € Darlehen an: gebundener Sollzins 2,60 % p. a. für 10 Jahre, effektiver Jahreszins 2,63 %, Rückzahlung in 120 gleichen Monatsraten. Dadurch sinkt der Betrag, der für den Kauf über die Bank oder eigene Mittel gedeckt werden muss. Sicherheiten und eine mögliche Nachrangvereinbarung regelt der notarielle Kaufvertrag. Vergabe nach Bonitätsprüfung, ein Anspruch besteht nicht.</p></details>
+<details><summary>Spare ich damit Bankzinsen und bekomme ich günstigere Bankkonditionen?</summary><p>Für den durch das Verkäuferdarlehen finanzierten Anteil wird kein zusätzlicher Bankkredit benötigt. Liegt der Zins für einen vergleichbaren Bankkredit über 2,6 % p. a., kann sich daraus ein Zinsvorteil ergeben. Ob die Bank für den verbleibenden Kredit einen niedrigeren Zinssatz anbietet, hängt von deren Bonitäts- und Sicherheitenprüfung ab. Eine Ersparnis oder Kreditzusage ist nicht garantiert.</p></details>
+<details><summary>Kann das Verkäuferdarlehen die erforderliche Anzahlung ersetzen?</summary><p>Das angebotene Verkäuferdarlehen macht rechnerisch bis zu 24 % des Kaufpreises aus. Wird es bankgerecht und gegebenenfalls nachrangig ausgestaltet, kann die Bank es teilweise oder ganz als wirtschaftliches Eigenkapital anerkennen. Es ist jedoch keine automatische Eigenkapitalzahlung und ersetzt die von der Bank geforderte eigene Anzahlung nicht zwingend. Kaufnebenkosten sind zusätzlich zu berücksichtigen.</p></details>
 <details><summary>Darf auf dem Grundstück gewohnt werden?</summary><p>Betriebsbezogenes Wohnen ist nach dem Bebauungsplan zulässig, sofern die Wohnung dem Gewerbebetrieb zugeordnet und ihm in Grundfläche und Baumasse untergeordnet ist. Die Zulässigkeit des konkreten Vorhabens ist gesondert zu prüfen.</p></details>
-<details><summary>Welche Bebauung ist auf dem Gewerbegrund möglich?</summary><p>Der Bebauungsplan Nr. 16 setzt ein Gewerbegebiet mit GRZ 0,8 und GFZ 1,6 fest, traufseitige Wandhöhe bis 7,50 m, Firsthöhe beim Satteldach bis 12,50 m. Eine konkrete Halle, Werkstatt, Büronutzung oder Betriebsleiterwohnung ist nur nach Maßgabe des Bebauungsplans und der erforderlichen Genehmigungen realisierbar. Der Flächen-Check liefert eine vereinfachte Beispielrechnung, keine verbindliche Baugenehmigung.</p></details>
-<details><summary>Darf ich nachts arbeiten?</summary><p>Ja, im Rahmen der festgesetzten Lärmkontingente von 45 dB(A) je m² nachts (22 bis 6 Uhr). Für den Bauantrag ist ein schalltechnisches Gutachten nötig.</p></details>
-<details><summary>Wie hoch ist die Gewerbesteuer?</summary><p>Der Gewerbesteuer-Hebesatz der Gemeinde Reischach beträgt 330 % (Grundsteuer B 280 %). Zum Vergleich: Altötting 370 %, Burghausen und Neuötting je 350 %.</p></details>
+<details><summary>Welche Bebauung ist auf dem Gewerbegrund möglich?</summary><p>Der Bebauungsplan Nr. 16 setzt ein Gewerbegebiet mit GRZ 0,8 und GFZ 1,6 fest, traufseitige Wandhöhe bis 7,50 m, Firsthöhe beim Satteldach bis 12,50 m. Eine konkrete Halle, Werkstatt, Büronutzung oder Betriebsleiterwohnung ist nur nach Maßgabe des Bebauungsplans und der erforderlichen Genehmigungen realisierbar. Der Flächen-Check liefert eine vereinfachte Beispielrechnung, keine verbindliche Baugenehmigung.</p></details>
+<details><summary>Darf ich nachts arbeiten?</summary><p>Ja, im Rahmen der festgesetzten Lärmkontingente von 45 dB(A) je m² nachts (22 bis 6 Uhr). Für den Bauantrag ist ein schalltechnisches Gutachten nötig.</p></details>
+<details><summary>Wie hoch ist die Gewerbesteuer?</summary><p>Der Gewerbesteuer-Hebesatz der Gemeinde Reischach beträgt 330 % (Grundsteuer B 280 %). Zum Vergleich: Altötting 370 %, Burghausen und Neuötting je 350 %.</p></details>
 </div>
 </div>
 </section>
@@ -862,7 +877,7 @@ dialog img{max-height:88vh;width:auto}
 <p><strong>Bitte selbst prüfen lassen.</strong> Ob und wie gebaut werden darf, entscheidet die Baugenehmigung. Ob eine Bank das Verkäuferdarlehen als Eigenkapital anerkennt und zu welchen Konditionen sie finanziert, entscheidet allein die Bank. Lassen Sie Ihr Vorhaben von Bank, Steuerberater, Architekt und gegebenenfalls Rechtsanwalt prüfen. Verbindlich ist nur der notarielle Kaufvertrag.</p>
 </section>
 <div class="container fine" id="seitenende">
-<p>Privatverkauf durch die Eigentümerin, kein Makler. Alle Angaben ohne Gewähr; Beispiele und Rechnungen dienen nur der unverbindlichen Ideenfindung. *Erschlossen über Straße und Kanal; bebaubar im Rahmen des Bebauungsplans, das konkrete Bauvorhaben erfordert die jeweils notwendigen Genehmigungen. Verkäuferdarlehen bis 300.000 €: Sollzins 2,60 % p. a. fest für 10 Jahre, effektiver Jahreszins 2,63 %, Beispiel siehe Abschnitt Finanzierung; Vergabe nach Bonitätsprüfung. Ob eine Bank es als Eigenkapitalersatz anerkennt, ist offen. Der Baurechner ist eine unverbindliche Modellrechnung.</p>
+<p>Privatverkauf durch die Eigentümerin, kein Makler. Alle Angaben ohne Gewähr; Beispiele und Rechnungen dienen nur der unverbindlichen Ideenfindung. *Erschlossen über Straße und Kanal; bebaubar im Rahmen des Bebauungsplans, das konkrete Bauvorhaben erfordert die jeweils notwendigen Genehmigungen. Verkäuferdarlehen bis 300.000 €: Sollzins 2,60 % p. a. fest für 10 Jahre, effektiver Jahreszins 2,63 %, Beispiel siehe Abschnitt Finanzierung; Vergabe nach Bonitätsprüfung. Ob eine Bank es als Eigenkapitalersatz anerkennt, ist offen. Der Baurechner ist eine unverbindliche Modellrechnung.</p>
 <div class="footer-links"><a href="/handwerksbetrieb-grundstueck-altoetting/">Für Handwerksbetriebe</a><a href="/lagerflaeche-logistik-a94/">Lager &amp; Logistik an der A94</a><a href="/gewerbegrundstueck-mit-betriebswohnung/">Mit Betriebswohnung</a><a href="/gewerbegrundstueck-verkaeuferdarlehen/">Verkäuferdarlehen</a><a href="/gewerbegrundstueck-kaufen-altoetting/">Landkreis Altötting</a><a href="/gewerbegrundstueck-chemiedreieck-burghausen/">Burghausen &amp; Chemiedreieck</a><a href="/grundstueck-fuer-halle-kaufen/">Grundstück für eine Halle</a></div>
 <div class="footer-links"><a href="#hinweis">Wichtiger Hinweis</a><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a><a href="https://www.facebook.com/profile.php?id=61575874143679" rel="noopener" target="_blank">Facebook</a><a href="https://www.youtube.com/@gewerbegrund-reischach" rel="noopener" target="_blank">YouTube</a></div>
 </div>
@@ -876,7 +891,7 @@ dialog img{max-height:88vh;width:auto}
 <h3>Zum Angebot</h3>
 <p>Die Seite informiert über das Gewerbegrundstück Flurstück 107/24, Gemarkung Reischach, im Eigentum der ZEN eGbR. Der Verkauf erfolgt provisionsfrei direkt durch die Eigentümerin. Die Inhalte sind kein rechtlich bindendes Verkaufsangebot. Angaben zu Grundstück, Bebauung, Mieten und Finanzierung sind unverbindlich; maßgeblich sind die amtlichen Unterlagen und der notarielle Kaufvertrag.</p>
 <h3>Finanzierung und Berechnungen</h3>
-<p>Rechnerische Beispiele ersetzen keine Bau-, Rechts-, Steuer- oder Finanzierungsberatung. Insbesondere entscheidet allein die finanzierende Bank über die Anerkennung und Finanzierung eines nachrangigen Verkäuferdarlehens. Verkäuferdarlehen: Sollzins 2,60 % p. a. fest für 10 Jahre, effektiver Jahreszins 2,63 %, 120 Monatsraten; Höhe bis 300.000 €, Sicherheiten und Rang regelt der notarielle Kaufvertrag. Formlose Auskünfte der Gemeinde sind unverbindlich und kein Bauvorbescheid.</p>
+<p>Rechnerische Beispiele ersetzen keine Bau-, Rechts-, Steuer- oder Finanzierungsberatung. Insbesondere entscheidet allein die finanzierende Bank über die Anerkennung und Finanzierung eines nachrangigen Verkäuferdarlehens. Verkäuferdarlehen: Sollzins 2,60 % p. a. fest für 10 Jahre, effektiver Jahreszins 2,63 %, 120 Monatsraten; Höhe bis 300.000 €, Sicherheiten und Rang regelt der notarielle Kaufvertrag. Formlose Auskünfte der Gemeinde sind unverbindlich und kein Bauvorbescheid.</p>
 <h3>Haftung und Urheberrecht</h3>
 <p>Die Inhalte werden sorgfältig zusammengestellt, bleiben jedoch ohne Gewähr für Vollständigkeit, Richtigkeit oder Aktualität. Verlinkte externe Inhalte verantworten deren jeweilige Betreiber. Texte, Bilder und Pläne sind urheberrechtlich geschützt.</p>
 <h3>Verbraucherstreitbeilegung</h3><p>Eine Teilnahme an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle erfolgt nicht.</p>
@@ -1056,5 +1071,10 @@ dialog img{max-height:88vh;width:auto}
   })();
   </script>
 <script>(function(){function f(){document.body.classList.toggle("show-float",window.scrollY>window.innerHeight*0.9)}window.addEventListener("scroll",f,{passive:true});f()})();</script>
-</body>
+<script>
+/* Buttons auf volle Spaltenbreiten runden (nur breite Bildschirme) */
+(function(){function snap(){var w=document.querySelector('section .wrap');if(!w)return;var cs=getComputedStyle(w);var g=parseFloat(cs.columnGap)||24;var col=parseFloat(cs.gridTemplateColumns)||74;
+document.querySelectorAll('section .btn').forEach(function(b){b.style.width='';if(window.innerWidth<901||b.closest('.c-act')||(b.parentElement.classList.contains('btns')&&getComputedStyle(b.parentElement).display=='grid'))return;var bw=b.getBoundingClientRect().width;var n=Math.ceil((bw+g)/(col+g));b.style.boxSizing='border-box';b.style.width=(n*col+(n-1)*g)+'px';});}
+window.addEventListener('load',snap);window.addEventListener('resize',snap);if(document.fonts)document.fonts.ready.then(snap);})();
+</script></body>
 </html>
